@@ -1,5 +1,5 @@
 (Windows, MinGW)
 
-Before building, edit build/config/MinGW. Delete -mno-cygwin as newer versions of g++ treat it as an error. Choose the desired minimum WINVER.
+Before building, edit ```build/config/MinGW```. Delete -mno-cygwin as newer versions of g++ treat it as an error. Choose the desired minimum WINVER.
 
 By default ```make``` will build the library for static linking. This is in general a good choice since you will likely be writing you own code on top of the library and use the few components that you need and you can choose to export whatever you want and build your own much smaller DLL instead of linking at run time with a kitchen sink DLL that has everything. It is then not obvious that when you compile your own code with Poco headers you must define **POCO_STATIC**. If you didn't the linker would complain about not able to link with any Poco classes. If you do -E to look at the pre-processor output you will see that without defining ```POCO_STATIC``` the included Poco headers will declare the classes to be dllimport and no wonder you can't link them against the static libraries you built!
