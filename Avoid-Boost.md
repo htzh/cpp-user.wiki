@@ -7,8 +7,6 @@ and ```wc``` on the output you will likely find something like
 $ wc test1
   279506   897765 10174700 test1
 ```
-No wonder all your tool chains are creaking and feeling sluggish ever since you added Boost as a dependency.
-
-If you have a Boost expert on hand that you are happy to keep on the payroll well by all means keep on using Boost.
+No wonder all your tool chains are creaking and feeling sluggish ever since you added Boost as a dependency. If you run into any issue here how are you going to debug it? If you have a Boost expert on hand that you are happy to keep on the payroll well by all means keep on using Boost.
 
 Note: ```boost/network.hpp``` is not in the official boost distribution but a separate cpp-netlib library that depends on Boost Asio.
