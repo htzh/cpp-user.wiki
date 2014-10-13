@@ -1,3 +1,5 @@
+Boost is a large library. It is possible my sentiment should only be directed towards certain Boost packages and I may be unfair to many parts of Boost that could be used without pulling in many thousands of lines of code. So I am still willing to try Boost if it seems unavoidable and dependence can be contained (e.g. I am interested in parts of Facebook's folly).
+
 If you ```g++ -E``` or ```clang++ -E``` (remember to pipe to less or redirect to file as well) a one-liner like
 ```
 #include <boost/network.hpp>
