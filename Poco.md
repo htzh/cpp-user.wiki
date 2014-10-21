@@ -11,3 +11,7 @@ The Poco binaries with names ending in d (e.g. ```-lPocoFoundationd```) are debu
 ### Zip
 
 For some reason (an oversight?) Zip component is not included in the basic distribution package even though it does not have external dependencies. To remedy this, I downloaded the ```-all``` package. I copied the existing Makefile to Makefile_all so as not to make all components by default. I then hand edited the Makefile to remove components other than Zip from COMPONENTS definition and removed all but Zip-libexec from the libexecs target. Also I remembered to copy over the config/MinGW from the section above. Now make -j 4 install did the job of adding the Zip component to my previous basic installation. The Makefile also let me define OMIT but I didn't take that approach as I would have to enter all the components I don't want for this build. I took the more expedient route. I renamed the hand edited Makefile to Makefile_Zip just to be clear.
+
+### Filesystem
+
+To ensure that the parent directories exist there is a convenient member function createDirectories to call. However if I call directly on a File object it will treat the whole path as a directory. Oddly Files don't have a parent member function, so I have to go back to a Path object for the parent() call. So this part of the interface is a bit rough.
