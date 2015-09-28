@@ -1,3 +1,3 @@
-[Nana](https://github.com/cnjinhao/nana) is a very cool GUI library that lets one use idiomatic C++ and with modern C++ (post C++11) it is very nice and readable indeed. For example the UI portion of [this realistic looking calculator demo](https://github.com/qPCR4vir/nana-demo/blob/0d4247eb1cf87fd69b082b1e6f109d9eb8c7832d/calculator.cpp#L167-L212) is less than 50 lines!
+[Nana](https://github.com/cnjinhao/nana) is a very cool GUI library that lets one use idiomatic C++ and with modern C++ (post C++11) it is very nice and readable indeed. Its creator Jinhao has been perfecting the idea since 2003. For example the UI portion of [this realistic looking calculator demo](https://github.com/qPCR4vir/nana-demo/blob/0d4247eb1cf87fd69b082b1e6f109d9eb8c7832d/calculator.cpp#L167-L212) is less than 50 lines! Not only that the code is portable so runs on both Windows and Linux/X11.
 
-The library is easy to build and I am looking forward to doing something interesting with it.
+The library is very easy to build and I am looking forward to doing something interesting with it.
