@@ -8,4 +8,4 @@ Aggregate initialization is the most efficient way to initialize structs for tho
 
 ### All CAPS name could conflict with macros
 
-System headers also define macros in all CAPS. Those that may be used by users are not guarded by leading or trailing underscores. This means all CAPS names can be magically transformed if there is an unintended conflict. I tend to like using all CAPS for enum types. So this is something to watch out of, in addition to the fact that the field names of enums are global (in the namespace).
+System headers also define macros in all CAPS. Those that may be used by users are not guarded by leading or trailing underscores. This means all CAPS names can be magically transformed if there is an unintended conflict. I tend to like using all CAPS for enum types. So this is something to watch out for, in addition to the fact that the field names of enums are global (in the namespace).
